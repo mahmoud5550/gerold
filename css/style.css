@@ -1,0 +1,499 @@
+/* ===============================navbar==================== */
+nav {
+    /* background-image: linear-gradient(toright , rgb(15, 7, 21)50%, rgba(15, 7, 21, 0.464)50%); */
+    background-color: transparent;
+    color: #fff;
+    position: fixed;
+    top: 0;
+    right: 0;
+    left: 0;
+    padding: 1.5625rem 1.25rem 1.25rem 1.25rem;
+    z-index: 9999;
+}
+
+nav .container {
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav .list ul {
+    display: flex;
+    /* align-items: center; */
+    gap: 1.875rem;
+}
+
+nav .list a {
+    font-size: .9375rem;
+    font-weight: 500;
+    line-height: 1.4375rem;
+
+}
+
+nav .logo {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+}
+
+nav .logo img {
+    width: 17%;
+
+}
+
+nav .btn {
+
+    background-image: linear-gradient(to right, #7947DE, #7947de4e);
+
+    color: white;
+    border: none;
+
+    padding: 14px 35px;
+    font-size: 16px;
+    border-radius: 25px;
+    cursor: pointer;
+
+}
+
+
+nav .btn:hover {
+    background-image: linear-gradient(to right, #7947de4e, #7947DE);
+}
+
+
+/* ===============================home==================== */
+
+.home {
+    background-image: linear-gradient(to right, rgb(15, 7, 21)85%, rgb(35, 19, 59));
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+
+.home .container {
+    margin-bottom: 2.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.home img {
+
+    border: .125rem solid hsla(260, 45%, 66%, 0.341);
+    transform: rotate(7deg);
+    border-radius: 2.375rem;
+    transition: 300ms;
+}
+
+.home img:hover {
+    transform: rotate(0deg);
+    border: .125rem solid #8750F7;
+}
+
+
+.home .content p {
+    max-width: 34.375rem;
+    font-size: 1.25rem;
+    line-height: 1.875rem;
+}
+
+
+.home .content span {
+    font-size: 2.25rem;
+    font-weight: 700;
+    line-height: 3.375rem;
+}
+
+ 
+
+.home .btn-box {
+    display: flex;
+    align-items: center;
+    gap: 1.875rem;
+}
+
+
+
+.btn-box .list ul {
+    display: flex;
+    gap: .625rem;
+}
+
+.home .content .btn {
+    background-color: transparent;
+    color: #7947DE;
+    border: #7947DE .0625rem solid;
+}
+
+.home .content .btn:hover {
+    background-color: #7947DE;
+    color: #fff;
+}
+
+
+.home .content .list li {
+    width: 2.1875rem;
+    height: 2.1875rem;
+    border-radius: 50%;
+    background-color: transparent;
+    border: #7947DE .0625rem solid;
+    color: #7947DE;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 400ms;
+}
+
+.home .content .list li:hover {
+    background-color: #7947DE;
+    color: #fff;
+}
+
+
+/* ======================counter===================== */
+
+.counter {
+    background-image: linear-gradient(to right, rgb(15, 7, 21)85%, rgb(35, 19, 59));
+    color: #DAD9DE;
+    text-align: center;
+}
+
+.counter .items {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.counter .item {
+    width: 25%;
+    display: flex;
+    align-items: center;
+    gap: .9375rem;
+
+}
+
+.counter .item span {
+    font-family: sans-serif;
+    font-size: 4rem;
+    font-weight: 700;
+    line-height: 4.375rem;
+}
+
+.counter .item p {
+    line-height: 1.5rem;
+    max-width: 4.375rem;
+}
+
+
+/* ======================works================== */
+
+.works {
+    background-image: linear-gradient(to right, rgb(15, 7, 21)85%, rgb(35, 19, 59));
+    text-align: center;
+    color: #fff;
+}
+
+.works header p{
+    margin: auto;
+    max-width: 700px;
+
+    
+}
+
+.works header h2 {
+    font-size: 45px;
+}
+
+.works-btns {
+    background-color: #050709;
+    width: 500px;
+    margin: 30px auto;
+    border-radius:20px;
+
+}
+
+.works-btns button {
+    background-color: transparent;    
+    color: white;
+    border: none;
+    
+    padding: 1.0625rem 2.1875rem;
+    font-size: 1rem;
+    border-radius: 1.5625rem;
+    cursor: pointer;
+}
+
+.works-btns .special {
+    background-color: #7947DE;    
+    
+    border: none;
+    
+    padding: 15px 25px;
+    font-size: 1rem;
+    border-radius: 1.5625rem;
+    cursor: pointer;
+}
+
+.works-imgs {
+    display: flex;
+    flex-flow: wrap;
+    --gap: 50px;
+    gap: var(--gap);
+}
+
+.works .img {
+    width:  calc((100% - var(--gap)) / 2);;
+    background-color: #140C1C;
+    padding: 40px 40px 0px 40px;
+    position: relative;
+}
+
+
+.works .img::after {
+    content: "Deloitte\AProject was about precision and information.";
+    white-space: pre-line;
+    font-size: 20px;
+    text-align: left;
+    padding: 10px;
+    position: absolute;
+    bottom: 15px;
+    width: 95%;
+    height: 25%;
+    border-radius: 20px;
+    transform: translateX(-50%);
+    background: linear-gradient(90deg, #5880c9 0%, #210f44 100%);
+    z-index: 2;
+    opacity: 0;
+    transition: opacity 400ms ease;
+}
+
+
+.works-imgs .img:hover::after {
+    opacity: 1;
+}
+
+
+/* ==============skills========= */
+
+
+.skills {
+    background-color: #0F0715;
+    text-align: center;
+    color: #fff;
+}
+
+.skills p{
+    margin: auto;
+    max-width: 700px;
+    margin-bottom: 20px;
+}
+
+.skills-imgs  {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-flow: wrap;
+    --gap:50px;
+    gap: var(--gap);
+}
+
+.skills-imgs .img {
+    width: calc(calc(100% - (var(--gap)*5))/6);
+   
+}
+
+/* .skills-imgs .img img {
+    filter: grayscale(90%);
+} */
+
+.skills .inner-img {
+    background-color: #140c1c00;
+    padding: 30px 15px 25px;
+    margin-bottom:15px ;
+    border-radius: 25px;
+    border: 1px solid transparent;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+    filter: grayscale(90%);
+    transition: 400ms;
+}
+
+.skills .img span {
+    font-size: 20px;
+    font-weight: 800;
+    
+    
+}
+
+.skills .inner-img:hover {
+    filter: grayscale(0%);
+    border: 1px solid #7947DE;
+    color: #7947DE;
+   
+}
+
+.skills .inner-img img{
+    width: 60%;
+    transition: 400ms;
+}
+
+.skills .inner-img:hover img {
+    transform: scale(1.1);
+}
+
+
+
+
+
+.skills .img p {
+    margin: 8px;
+    color: RGB(135, 80, 247);
+}
+
+
+
+
+
+/* ===============================contact-section ============== */
+
+
+.contact-section {
+    padding: 80px 20px;
+    background: linear-gradient(145deg, #050709, #050709);
+  }
+
+  .contact-section .container {
+    
+    
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    justify-content: space-between;
+  }
+
+  .form-container {
+    flex: 1;
+    max-width: 650px;
+    background: #140C1C;
+    padding: 30px;
+    border-radius: 16px;
+  }
+
+  .form-container h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+    color: #c084fc;
+  }
+
+  .form-container p {
+    color: #94a3b8;
+    margin-bottom: 30px;
+  }
+
+  .form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  .form-container input,
+  .form-container select,
+  .form-container textarea {
+    width: 100%;
+    padding: 12px;
+    background: #0f0f0f;
+    border: 1px solid #2d2d2d;
+    border-radius: 10px;
+    color: #fff;
+  }
+
+  .form-container textarea {
+    grid-column: span 2;
+    min-height: 150px;
+  }
+
+  .form-container button {
+    margin-top: 10px;
+    
+    padding: 15px 35px;
+    border: none;
+    border-radius: 50px;
+    background: linear-gradient(90deg, #7c27cb, #4a179d);
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  .info-container {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    
+  }
+
+  .info-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 30px;
+  }
+
+  .info-icon {
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(90deg, #9333ea, #6d28d9);
+    border-radius: 50%;
+    color: #fff;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 20px;
+  }
+
+  
+
+  .info-text h4 {
+    margin: 0;
+    font-size: 16px;
+    color: #cbd5e1;
+  }
+
+  .info-text p {
+    font-size: 18px;
+    font-weight: 600;
+    color: #fff;
+  }
+
+
+
+
+
+
+
+
+
+
+  /* =================footer============ */
+
+  footer {
+    padding-top: 40px;
+    background-color: #0F0715;
+    text-align: center;
+    color:RGB(135, 80, 247);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  footer .img {
+    width: 75px;
+    margin-bottom: 30px;
+  }
